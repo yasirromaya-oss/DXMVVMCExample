@@ -1,4 +1,4 @@
-# DXTemplate
+# DXMVVMCExample
 
 ## Demo project demonstrates
 
